@@ -1,0 +1,22 @@
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local databases containing private records
+student.db
+*.sqlite
+*.sqlite3
+
+# Local browser profiles and caches
+data/chrome_db/
+
+# Temporary files
+*.log
+.DS_Store

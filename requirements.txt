@@ -12,3 +12,4 @@ sqlalchemy
 pandas
 requests
 langchain-huggingface
+langchain-chroma

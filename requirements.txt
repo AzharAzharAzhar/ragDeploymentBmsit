@@ -11,3 +11,4 @@ sentence-transformers
 sqlalchemy
 pandas
 requests
+langchain-huggingface
